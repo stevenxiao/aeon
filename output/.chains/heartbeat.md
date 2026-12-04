@@ -1,13 +1,4 @@
-Heartbeat 2026-12-02 (ambient)
-
-🔴 FAILED: heartbeat — last failed 2026-12-01 23:42 UTC; 247 consecutive failures, 0 successes. Error sig: 'OpenRouter r…' (gateway/provider auth or rate-limit on the claude path). Note: this very run completed via the hermes harness, so the break is specific to the old gateway path, not the fleet config.
-
-🟡 WATCH: chain:dev-loop dispatched 2026-11-30 14:32 UTC (~52h ago), never completed a run — scheduler may not be wired up for chains.
-
-🟡 STALLED: 5 dependabot PRs open >24h — #7 (since Oct 1), #10/#11/#12 (since Nov 1), #14 (since Dec 1).
-
-🟡 OPEN ISSUE: #6 'health: heartbeat' (machine-managed regression thread, not yet in INDEX.md).
-
-🔵 MEMORY: notification channels still unconfigured (MEMORY.md Next Priorities) — affects deliverability of alerts like this one.
-
-STATUS_PAGE=WATCH
+🔴 DEGRADED — heartbeat fleet check 2026-12-04
+🔴 FAILED: heartbeat — failed 2026-12-03 19:57 UTC (OpenRouter billing/credits exhausted for z-ai/glm-5.3), error sig: 'ts given your current in-flight requests… Retry after in-flight requests settle, or add credits.' Last success 2026-12-02 18:33 UTC (~40h ago, >36h self-check threshold). Run tally 1 success / 249 runs. This run is executing on the hermes harness and completed, which should reset the streak.
+Warming up (no action): chain:dev-loop dispatched 2026-12-03 19:54 UTC, never completed a run (<24h first dispatch).
+STATUS_PAGE=DEGRADED — regenerated docs/status.md. (PR staleness + notification-channel backlog already notified in 2026-12-02 log; deduped.)
