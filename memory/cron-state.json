@@ -1,14 +1,14 @@
 {
   "heartbeat": {
     "last_dispatch": "2026-12-10T20:14:46Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-10T04:41:56Z",
-    "total_runs": 262,
+    "last_status": "failed",
+    "last_failed": "2026-12-10T20:17:39Z",
+    "total_runs": 263,
     "total_successes": 2,
-    "total_failures": 260,
-    "consecutive_failures": 12,
+    "total_failures": 261,
+    "consecutive_failures": 13,
     "success_rate": 0.01,
-    "last_error": "er reported that billing, credits, or account entitlement is exhausted for z-ai/glm-5.3. Add credits or update billing with that provider, then retry. OpenRouter billing: https://openrouter.ai/setting",
+    "last_error": "and upgrade to a paid account  OpenRouter reported that billing, credits, or account entitlement is exhausted for z-ai/glm-5.3. Add credits or update billing with that provider, then retry. OpenRouter",
     "last_success": "2026-12-04T10:09:06Z"
   },
   "chain:dev-loop": {
