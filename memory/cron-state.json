@@ -1,12 +1,12 @@
 {
   "heartbeat": {
     "last_dispatch": "2026-12-19T21:41:47Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-19T14:27:35Z",
-    "total_runs": 281,
+    "last_status": "failed",
+    "last_failed": "2026-12-19T21:44:49Z",
+    "total_runs": 282,
     "total_successes": 2,
-    "total_failures": 279,
-    "consecutive_failures": 31,
+    "total_failures": 280,
+    "consecutive_failures": 32,
     "success_rate": 0.01,
     "last_error": "i/glm-5.3. Add credits or update billing with that provider, then retry. OpenRouter billing: https://openrouter.ai/settings/credits You can switch providers temporarily with /model <model> --provider ",
     "last_success": "2026-12-04T10:09:06Z"
